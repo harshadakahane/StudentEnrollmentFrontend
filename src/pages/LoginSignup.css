@@ -1,0 +1,88 @@
+.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #298069 0%, #6dd5fa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.app-title {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #298069;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  text-shadow: 1px 2px 8px #e0eafc;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #b2bec3;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border: 1.5px solid #2980b9;
+}
+
+button {
+  padding: 0.7rem 1rem;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+button:hover {
+  background: #247123;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.success {
+  color: #27ae60;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.switch-link {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #636e72;
+}
+
+.switch-link a {
+  color: #298069;
+  text-decoration: none;
+  font-weight: 600;
+}
